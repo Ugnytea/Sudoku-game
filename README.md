@@ -15,7 +15,7 @@ A standalone Sudoku game written in C, built as a personal winter break project.
 1. Clone repository:
 
 ```
-git clone https://github.com/.../Sudoku-game.git
+git clone https://github.com/Ugnytea/Sudoku-game.git
 ```
 
 2. Navigate to the source directory and run the application:
@@ -33,7 +33,6 @@ gcc sudoku.c -o sudoku
 - Played fully in the terminal with clean, colorful visuals.
 - Play sudoku on 3 difficulty levels.
 - Progress is saved locally to text files and can be resumed anytime.
-- Saves stored locally as text files.
 - Input follows `row column value` format (e.g., 1 3 5).
 
 ---
